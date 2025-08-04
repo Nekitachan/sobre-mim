@@ -1,0 +1,19 @@
+.link {
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+    color: var(--cor-fonte-principal);
+}
+
+.link:hover {
+    color: var(--azul-medio);
+}
+.link:active {
+    color: var(--azul-escuro);
+}
+.link:focus {
+    color: var(--azul-medio);
+}
+
+.linkDestacado {
+    text-decoration: underline;
+}
